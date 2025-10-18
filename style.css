@@ -1,0 +1,27 @@
+a:link {
+  color: rgb(0, 247, 255);
+}
+
+a:visited {
+  color: green;
+}
+
+a:hover {
+  color: hotpink;
+}
+a:active {
+  color: blue;
+}
+input:focus {
+  background-color: yellow;
+}
+
+p{
+    display: none;
+    background-color: aquamarine;
+    padding: 20px;
+}
+
+.c1:hover p{
+    display: block;
+}    
